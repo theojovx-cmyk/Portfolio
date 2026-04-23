@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Court-métrage d'horreur - Projet cinématographique | Portfolio Théo Joly" />
+  <title>Court-métrage d'Horreur | Théo Joly</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#contenu" class="skip-link">Aller au contenu</a>
+  
+  <header role="banner">
+    <div class="header-container">
+      <div class="logo-section">
+        <h1><a href="index.html">Théo Joly</a></h1>
+        <p class="subtitle">Développeur Web & Designer MMI</p>
+      </div>
+      <nav aria-label="Navigation principale" class="priority-nav">
+        <button id="burger" class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Ouvrir le menu">
+          <span class="burger-line"></span>
+          <span class="burger-line"></span>
+          <span class="burger-line"></span>
+        </button>
+        <ul id="nav-menu" class="nav-menu">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="competences.html">Compétences</a></li>
+          <li><a href="projets.html">Projets</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="theme-toggle" class="theme-toggle" aria-label="Changer de thème" title="Basculer mode sombre/clair">
+        <span class="theme-icon">🌙</span>
+      </button>
+    </div>
+  </header>
+  
+  <main id="contenu" role="main">
+    <!-- Fil d'Ariane -->
+    <nav class="breadcrumb container" aria-label="Fil d'Ariane">
+      <ol>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="projets.html">Projets</a></li>
+        <li aria-current="page">Court-métrage d'Horreur</li>
+      </ol>
+    </nav>
+
+    <!-- En-tête du projet -->
+    <section class="project-header" aria-labelledby="titre-projet">
+      <div class="container">
+        <h1 id="titre-projet" class="project-title fade-in">Court-métrage d'Horreur</h1>
+        <p class="project-subtitle">Exploration cinématographique du suspense et de l'atmosphère</p>
+        <div class="project-tags">
+          <span class="tag">Cinéma</span>
+          <span class="tag">Horreur</span>
+          <span class="tag">Montage vidéo</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Image du projet + Vidéo -->
+    <section class="project-image-section">
+      <div class="container">
+        <!-- Vignette du film -->
+        <figure class="project-main-image fade-in-up">
+          <img 
+            src="img/image court metrage.png.png" 
+            alt="Capture vidéo du court-métrage d'horreur" 
+            loading="lazy"
+          />
+          <figcaption>Capture d'écran du court-métrage</figcaption>
+        </figure>
+
+        <!-- Lecteur vidéo HTML5 -->
+        <div class="video-container fade-in-up">
+          <div class="video-header">
+            <h2>Extraits du court-métrage</h2>
+            <p class="video-info">Passages sélectionnés de la production</p>
+          </div>
+          
+          <div class="video-player-wrapper">
+            <video 
+              controls 
+              width="100%" 
+              height="auto"
+              poster="img/image court metrage.png.png"
+              aria-label="Lecteur vidéo du court-métrage d'horreur"
+              class="video-player"
+            >
+              <source src="img/videohorror-short.mp4.mov" type="video/mp4">
+              <source src="img/videohorror-short.mp4.mov" type="video/quicktime">
+              <p>Votre navigateur ne supporte pas la vidéo HTML5. <a href="img/videohorror-short.mp4.mov">Télécharger la vidéo</a></p>
+            </video>
+          </div>
+          
+          <div class="video-note">
+            <strong>⚠️ Avertissement :</strong> Cette vidéo contient des scènes d'horreur et occultisme. Atmosphère ténébreuse et suspense psychologique.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contenu du projet -->
+    <section class="project-content container">
+      <div class="project-grid">
+        <!-- Colonne gauche: Description -->
+        <div class="project-description fade-in-left">
+          <h2>À propos du projet</h2>
+          <p>
+            Ce court-métrage est un <strong>projet académique fictif</strong> explorant les codes du cinéma d'horreur et du suspense. De la <strong>pré-production</strong> à la <strong>post-production</strong>, ce projet démontre une maîtrise complète du processus cinématographique : direction artistique, cadrage, montage et sound design.
+          </p>
+          
+          <h3>Direction artistique</h3>
+          <p>
+            L'atmosphère générale repose sur l'obscurité, l'inconnu et le malaise psychologique. Chaque cadre est pensé pour créer du suspense graduellement, guidant le spectateur vers une révélation finale. Les choix de lumière, les transitions et la musique jouent des rôles cruciaux.
+          </p>
+
+          <h3>Étapes de production</h3>
+          <ul class="process-list">
+            <li><strong>Concept :</strong> Développement de l'histoire et de l'atmosphère générale</li>
+            <li><strong>Storyboard :</strong> Planification visuelle scène par scène</li>
+            <li><strong>Tournage :</strong> Production des plans avec mise en lumière soignée</li>
+            <li><strong>Montage :</strong> Assemblage des plans avec rythme et dynamique</li>
+            <li><strong>Sound Design :</strong> Création d'une bande sonore immersive</li>
+            <li><strong>Étalonnage :</strong> Correction colorimétrique pour renforcer l'ambiance sombre</li>
+          </ul>
+
+          <div class="cta-buttons">
+            <a href="projets.html" class="btn btn-secondary">Retour aux projets</a>
+          </div>
+        </div>
+
+        <!-- Colonne droite: Détails -->
+        <aside class="project-details fade-in-right">
+          <div class="detail-card">
+            <h3>Détails du projet</h3>
+            
+            <div class="detail-item">
+              <span class="detail-label">Type</span>
+              <span class="detail-value">Court-métrage narratif</span>
+            </div>
+            
+            <div class="detail-item">
+              <span class="detail-label">Genre</span>
+              <span class="detail-value">Horreur / Suspense</span>
+            </div>
+            
+            <div class="detail-item">
+              <span class="detail-label">Année</span>
+              <span class="detail-value">2024-2025</span>
+            </div>
+            
+            <div class="detail-item">
+              <span class="detail-label">Durée</span>
+              <span class="detail-value">Extraits montés</span>
+            </div>
+            
+            <div class="detail-item">
+              <span class="detail-label">Outils</span>
+              <span class="detail-value">DaVinci Resolve, Premiere Pro, Adobe Audition</span>
+            </div>
+            
+            <div class="detail-item">
+              <span class="detail-label">Compétences</span>
+              <span class="detail-value">Montage, Sound Design, Colorisation, Mise en scène</span>
+            </div>
+          </div>
+
+          <div class="detail-card">
+            <h3>Influences cinématographiques</h3>
+            <ul class="inspiration-list">
+              <li>Cinéma d'horreur psychologique</li>
+              <li>Mise en scène de suspense (Hitchcock, Ari Aster)</li>
+              <li>Ambiance et atmosphère sombre</li>
+              <li>Montage dynamique et coupes nettes</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Section supplémentaire: Apprentissages -->
+      <section class="project-learnings">
+        <h2>Ce que j'ai appris</h2>
+        <div class="learnings-grid">
+          <article class="learning-card">
+            <h3>Montage narratif</h3>
+            <p>Comment utiliser le montage pour créer du rythme, du suspense et guider les émotions du spectateur.</p>
+          </article>
+          <article class="learning-card">
+            <h3>Design sonore</h3>
+            <p>L'importance cruciale du son dans la création de l'atmosphère et du suspense cinématographique.</p>
+          </article>
+          <article class="learning-card">
+            <h3>Direction de la photographie</h3>
+            <p>Gestion de la lumière, des ombres et des contrastes pour renforcer les émotions et l'atmosphère.</p>
+          </article>
+          <article class="learning-card">
+            <h3>Colorisation et étalonnage</h3>
+            <p>Utilisation de la couleur comme outil narratif pour créer une identité visuelle et émotionnelle.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section: Techniques employées -->
+      <section class="project-techniques">
+        <h2>Techniques cinématographiques utilisées</h2>
+        <div class="techniques-grid">
+          <div class="technique-item">
+            <h3>Plans et Angles</h3>
+            <p>Utilisation de plans larges pour l'établissement, de gros plans pour l'intensité émotionnelle, et de plongées/contre-plongées pour le pouvoir et la domination.</p>
+          </div>
+          <div class="technique-item">
+            <h3>Transitions</h3>
+            <p>Coupes nettes pour le suspense, fondus pour les transitions temporelles, et match-cuts pour créer des parallèles visuels.</p>
+          </div>
+          <div class="technique-item">
+            <h3>Mouvement de caméra</h3>
+            <p>Zoom progressif pour créer l'inconfort, travelings latéraux pour explorer l'espace, et handheld pour l'immédiateté.</p>
+          </div>
+          <div class="technique-item">
+            <h3>Bande sonore</h3>
+            <p>Silence stratégique, bruits ambiants dégradés, et score original pour amplifier l'horreur et le suspense.</p>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- Projets connexes -->
+    <section class="related-projects">
+      <div class="container">
+        <h2>Autres projets</h2>
+        <div class="related-grid">
+          <article class="related-card fade-in">
+            <div class="related-image">
+              <img src="img/imgalcorn-affiche.jpg.png" alt="Affiche John Alcorn" loading="lazy" />
+            </div>
+            <h3><a href="projet-alcorn.html">L'Art en Lettres - John Alcorn</a></h3>
+            <p>Affiche Pop Art avec typographie expressive et couleurs vibrantes.</p>
+            <a href="projet-alcorn.html" class="btn btn-primary btn-small">Lire plus</a>
+          </article>
+
+          <article class="related-card fade-in">
+            <div class="related-image">
+              <img src="img/imgscarface-bass.jpg.png" alt="Affiche Scarface style Saul Bass" loading="lazy" />
+            </div>
+            <h3><a href="projet-scarface.html">Scarface — Saul Bass</a></h3>
+            <p>Réinterprétation minimaliste dans le style du maître du graphisme.</p>
+            <a href="projet-scarface.html" class="btn btn-primary btn-small">Lire plus</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Théo Joly</h3>
+          <p>Étudiant en BUT Métiers du Multimédia et de l'Internet</p>
+        </div>
+        <div class="footer-section">
+          <h3>Navigation</h3>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="competences.html">Compétences</a></li>
+            <li><a href="projets.html">Projets</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>Légal</h3>
+          <ul>
+            <li><a href="mentions.html">Mentions légales</a></li>
+            <li><a href="politique-confidentialite.html">Politique de confidentialité</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <small>&copy; <span id="annee"></span> Théo Joly - BUT MMI. Tous droits réservés.</small>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="app.js"></script>
+</body>
+</html>

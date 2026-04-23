@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="graphicGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fa709a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fee140;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#graphicGrad)"/>
+  <circle cx="100" cy="80" r="50" fill="#ff6b6b" opacity="0.8"/>
+  <rect x="180" y="50" width="80" height="80" fill="#4ecdc4" rx="10" opacity="0.8"/>
+  <polygon points="280,150 320,50 360,150" fill="#95e1d3" opacity="0.8"/>
+  <circle cx="120" cy="200" r="40" fill="#ffe66d" opacity="0.8"/>
+  <rect x="200" y="180" width="60" height="60" fill="#ff6b9d" rx="8" opacity="0.8"/>
+  <path d="M 320 240 Q 340 220 360 240" fill="none" stroke="#a8e6cf" stroke-width="3" opacity="0.8"/>
+  <text x="200" y="290" font-size="16" fill="#ffffff" font-weight="bold" text-anchor="middle">Design Créatif</text>
+</svg>

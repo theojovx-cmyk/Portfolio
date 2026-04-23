@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Découvrez tous les projets de Théo Joly - Portfolio de projets web, design et multimédia." />
+  <title>Mes Projets - Théo Joly Portfolio MMI</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#contenu" class="skip-link">Aller au contenu</a>
+  
+  <header role="banner">
+    <div class="header-container">
+      <div class="logo-section">
+        <h1><a href="index.html">Théo Joly</a></h1>
+        <p class="subtitle">Développeur Web & Designer MMI</p>
+      </div>
+      <nav aria-label="Navigation principale" class="priority-nav">
+        <button id="burger" class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Ouvrir le menu">
+          <span class="burger-line"></span>
+          <span class="burger-line"></span>
+          <span class="burger-line"></span>
+        </button>
+        <ul id="nav-menu" class="nav-menu">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="competences.html">Compétences</a></li>
+          <li><a href="projets.html" aria-current="page">Projets</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="theme-toggle" class="theme-toggle" aria-label="Changer de thème" title="Basculer mode sombre/clair">
+        <span class="theme-icon">🌙</span>
+      </button>
+    </div>
+  </header>
+  
+  <main id="contenu" role="main">
+    <!-- Fil d'Ariane -->
+    <nav class="breadcrumb container" aria-label="Fil d'Ariane">
+      <ol>
+        <li><a href="index.html">Accueil</a></li>
+        <li aria-current="page">Projets</li>
+      </ol>
+    </nav>
+
+    <!-- En-tête de la page -->
+    <section class="page-header">
+      <div class="container">
+        <h1>Mes Projets</h1>
+        <p>Découvrez une sélection de mes réalisations en design, développement web et multimédia.</p>
+      </div>
+    </section>
+
+    <!-- Grille de projets -->
+    <section class="container" aria-labelledby="titre-projets">
+      <h2 id="titre-projets" class="visually-hidden">Galerie de projets</h2>
+      
+      <div class="grille-projets">
+        
+        <!-- Projet 1 : L'Art en Lettres - John Alcorn -->
+        <article class="carte-projet fade-in">
+          <div class="carte-image">
+            <img src="img/imgalcorn-affiche.jpg.png" alt="L'Art en Lettres - Affiche John Alcorn" loading="lazy" />
+            <span class="tag-projet">Design Graphique</span>
+          </div>
+          <div class="carte-contenu">
+            <h3>L'Art en Lettres</h3>
+            <p>Affiche d'exposition Pop Art célébrant John Alcorn, illustrateur américain iconique. Exploration de typographie expressive et couleurs vibrantes en format A3 imprimé.</p>
+            <div class="projet-meta">
+              <span class="meta-item">Affichage</span>
+              <span class="meta-item">Pop Art</span>
+              <span class="meta-item">Typographie</span>
+            </div>
+            <a href="projet-alcorn.html" class="btn btn-primary btn-small">Voir le projet</a>
+          </div>
+        </article>
+
+        <!-- Projet 2 : Scarface — Saul Bass -->
+        <article class="carte-projet fade-in">
+          <div class="carte-image">
+            <img src="img/imgscarface-bass.jpg.png" alt="Scarface - Affiche style Saul Bass" loading="lazy"
+                 onerror="this.src='img/image%202.jpg'" />
+            <span class="tag-projet">Design Minimaliste</span>
+          </div>
+          <div class="carte-contenu">
+            <h3>Scarface — Saul Bass</h3>
+            <p>Réinterprétation fictive d'une affiche film dans le style minimaliste de Saul Bass. Étude de composition géométrique épurée et impact typographique maximal.</p>
+            <div class="projet-meta">
+              <span class="meta-item">Cinéma</span>
+              <span class="meta-item">Minimalisme</span>
+              <span class="meta-item">Affiche</span>
+            </div>
+            <a href="projet-scarface.html" class="btn btn-primary btn-small">Voir le projet</a>
+          </div>
+        </article>
+
+        <!-- Projet 3 : Court-métrage d'Horreur -->
+        <article class="carte-projet fade-in">
+          <div class="carte-image">
+            <img src="img/image court metrage.png.png" alt="Court-métrage d'Horreur" loading="lazy" />
+            <span class="tag-projet">Cinéma</span>
+          </div>
+          <div class="carte-contenu">
+            <h3>Court-métrage d'Horreur</h3>
+            <p>Projet cinématographique fictif explorant le suspense et l'atmosphère ténébreuse. Direction artistique sombre, montage tendu et sound design immersif de la pré à la post-production.</p>
+            <div class="projet-meta">
+              <span class="meta-item">Horreur</span>
+              <span class="meta-item">Montage vidéo</span>
+              <span class="meta-item">Sound Design</span>
+            </div>
+            <a href="projet-horror.html" class="btn btn-primary btn-small">Voir le projet</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Section CTA -->
+    <section class="section-light">
+      <div class="container text-center">
+        <h2>Envie de collaborer ?</h2>
+        <p>Si vous avez un projet ou une question, n'hésitez pas à me contacter.</p>
+        <a href="contact.html" class="btn btn-primary">Me contacter</a>
+      </div>
+    </section>
+  </main>
+  
+  <footer role="contentinfo">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Théo Joly</h3>
+          <p>Étudiant en BUT Métiers du Multimédia et de l'Internet</p>
+        </div>
+        <div class="footer-section">
+          <h3>Navigation</h3>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="competences.html">Compétences</a></li>
+            <li><a href="projets.html">Projets</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>Légal</h3>
+          <ul>
+            <li><a href="mentions.html">Mentions légales</a></li>
+            <li><a href="politique-confidentialite.html">Politique de confidentialité</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <small>&copy; <span id="annee"></span> Théo Joly - BUT MMI. Tous droits réservés.</small>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Affiche d'exposition John Alcorn - Création graphique Pop Art | Portfolio Théo Joly" />
+  <title>L'Art en Lettres - John Alcorn | Théo Joly</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#contenu" class="skip-link">Aller au contenu</a>
+  
+  <header role="banner">
+    <div class="header-container">
+      <div class="logo-section">
+        <h1><a href="index.html">Théo Joly</a></h1>
+        <p class="subtitle">Développeur Web & Designer MMI</p>
+      </div>
+      <nav aria-label="Navigation principale" class="priority-nav">
+        <button id="burger" class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Ouvrir le menu">
+          <span class="burger-line"></span>
+          <span class="burger-line"></span>
+          <span class="burger-line"></span>
+        </button>
+        <ul id="nav-menu" class="nav-menu">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="competences.html">Compétences</a></li>
+          <li><a href="projets.html">Projets</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="theme-toggle" class="theme-toggle" aria-label="Changer de thème" title="Basculer mode sombre/clair">
+        <span class="theme-icon">🌙</span>
+      </button>
+    </div>
+  </header>
+  
+  <main id="contenu" role="main">
+    <!-- Fil d'Ariane -->
+    <nav class="breadcrumb container" aria-label="Fil d'Ariane">
+      <ol>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="projets.html">Projets</a></li>
+        <li aria-current="page">L'Art en Lettres</li>
+      </ol>
+    </nav>
+
+    <!-- En-tête du projet -->
+    <section class="project-header" aria-labelledby="titre-projet">
+      <div class="container">
+        <h1 id="titre-projet" class="project-title fade-in">L'Art en Lettres</h1>
+        <p class="project-subtitle">Affiche d'exposition John Alcorn</p>
+        <div class="project-tags">
+          <span class="tag">Pop Art</span>
+          <span class="tag">Typographie</span>
+          <span class="tag">Design Graphique</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Image du projet -->
+    <section class="project-image-section">
+      <div class="container">
+        <figure class="project-main-image fade-in-up">
+          <img 
+            src="img/imgalcorn-affiche.jpg.png" 
+            alt="Affiche d'exposition L'Art en Lettres - John Alcorn" 
+            loading="lazy"
+          />
+          <figcaption>Affiche d'exposition - Format A3 (297 x 420 mm)</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Contenu du projet -->
+    <section class="project-content container">
+      <div class="project-grid">
+        <!-- Colonne gauche: Description -->
+        <div class="project-description fade-in-left">
+          <h2>À propos du projet</h2>
+          <p>
+            Cette affiche célèbre l'œuvre iconique de <strong>John Alcorn</strong>, illustrateur et graphiste américain légendaire. Le projet explore son univers Pop Art caractérisé par des formes dynamiques, une typographie expressive et une palette de couleurs vibrante.
+          </p>
+          
+          <h3>Concept créatif</h3>
+          <p>
+            L'affiche capture l'essence du style Alcorn avec une composition énergique où les lettres deviennent des éléments visuels. Les couleurs acidulées et les formes organiques créent un dialogue visuel captivant, parfait pour promouvoir une exposition consacrée à ses créations.
+          </p>
+
+          <h3>Procédé de création</h3>
+          <ul class="process-list">
+            <li><strong>Recherche :</strong> Étude approfondie de l'œuvre de John Alcorn</li>
+            <li><strong>Croquis :</strong> Explorations typographiques et layouts multiples</li>
+            <li><strong>Design numérique :</strong> Mise en forme dans Figma et Canva</li>
+            <li><strong>Affinages :</strong> Ajustements chromatiques et positionnement</li>
+            <li><strong>Impression :</strong> Format A3 haute résolution (300 dpi)</li>
+          </ul>
+
+          <div class="cta-buttons">
+            <a href="projets.html" class="btn btn-secondary">Retour aux projets</a>
+          </div>
+        </div>
+
+        <!-- Colonne droite: Détails -->
+        <aside class="project-details fade-in-right">
+          <div class="detail-card">
+            <h3>Détails du projet</h3>
+            
+            <div class="detail-item">
+              <span class="detail-label">Type</span>
+              <span class="detail-value">Design Graphique</span>
+            </div>
+            
+            <div class="detail-item">
+              <span class="detail-label">Catégorie</span>
+              <span class="detail-value">Affichage / Print</span>
+            </div>
+            
+            <div class="detail-item">
+              <span class="detail-label">Année</span>
+              <span class="detail-value">2024-2025</span>
+            </div>
+            
+            <div class="detail-item">
+              <span class="detail-label">Format</span>
+              <span class="detail-value">A3 (297 × 420 mm)</span>
+            </div>
+            
+            <div class="detail-item">
+              <span class="detail-label">Outils</span>
+              <span class="detail-value">Figma, Photoshop, Canva</span>
+            </div>
+            
+            <div class="detail-item">
+              <span class="detail-label">Compétences</span>
+              <span class="detail-value">Composition, Typographie, Colorimétrie</span>
+            </div>
+          </div>
+
+          <div class="detail-card">
+            <h3>Inspirations</h3>
+            <ul class="inspiration-list">
+              <li>Mouvement Pop Art (1950-60s)</li>
+              <li>Graphisme affichiste français</li>
+              <li>Typographie expressive</li>
+              <li>Keith Haring & Andy Warhol</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Section supplémentaire: Apprentissages -->
+      <section class="project-learnings">
+        <h2>Ce que j'ai appris</h2>
+        <div class="learnings-grid">
+          <article class="learning-card">
+            <h3>Théorie des couleurs</h3>
+            <p>Compréhension des contrastes de couleur et harmonie chromatique pour créer une affiche percutante et lisible.</p>
+          </article>
+          <article class="learning-card">
+            <h3>Typographie avancée</h3>
+            <p>Maîtrise du kerning, du tracking et de la hiérarchie typographique pour un impact maximal.</p>
+          </article>
+          <article class="learning-card">
+            <h3>Composition visuelle</h3>
+            <p>Application des règles de cadrage, d'équilibre et de point focal pour guider l'œil du spectateur.</p>
+          </article>
+          <article class="learning-card">
+            <h3>Design pour impression</h3>
+            <p>Gestion des paramètres d'impression (résolution, couleurs CMYK, saignements) pour une qualité optimale.</p>
+          </article>
+        </div>
+      </section>
+    </section>
+
+    <!-- Projets connexes -->
+    <section class="related-projects">
+      <div class="container">
+        <h2>Autres projets</h2>
+        <div class="related-grid">
+          <article class="related-card fade-in">
+            <div class="related-image">
+              <img src="img/imgscarface-bass.jpg.png" alt="Affiche Scarface style Saul Bass" loading="lazy" />
+            </div>
+            <h3><a href="projet-scarface.html">Scarface — Saul Bass</a></h3>
+            <p>Réinterprétation minimaliste dans le style du maître du graphisme.</p>
+            <a href="projet-scarface.html" class="btn btn-primary btn-small">Lire plus</a>
+          </article>
+
+          <article class="related-card fade-in">
+            <div class="related-image">
+              <img src="img/image court metrage.png.png" alt="Court-métrage d'horreur" loading="lazy" />
+            </div>
+            <h3><a href="projet-horror.html">Court-métrage d'Horreur</a></h3>
+            <p>Exploration cinématographique du suspense et de l'atmosphère ténébreuse.</p>
+            <a href="projet-horror.html" class="btn btn-primary btn-small">Lire plus</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Théo Joly</h3>
+          <p>Étudiant en BUT Métiers du Multimédia et de l'Internet</p>
+        </div>
+        <div class="footer-section">
+          <h3>Navigation</h3>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="competences.html">Compétences</a></li>
+            <li><a href="projets.html">Projets</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>Légal</h3>
+          <ul>
+            <li><a href="mentions.html">Mentions légales</a></li>
+            <li><a href="politique-confidentialite.html">Politique de confidentialité</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <small>&copy; <span id="annee"></span> Théo Joly - BUT MMI. Tous droits réservés.</small>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="app.js"></script>
+</body>
+</html>
